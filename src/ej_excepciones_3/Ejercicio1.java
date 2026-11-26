@@ -1,0 +1,25 @@
+package ej_excepciones_3;
+
+import java.util.Scanner;
+
+public class Ejercicio1 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        String[] months = {"January", "February", "March", "April",
+            "May", "June", "July", "August", "September", "October",
+            "November", "December"};
+        int[] dom = {31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31};
+
+        System.out.println("Introduce un número entre 1 y 12");
+        int num = sc.nextInt();
+
+        try {
+            System.out.println(months[num - 1] + " -> " + dom[num - 1]);
+        } catch (ArrayIndexOutOfBoundsException e) {
+            System.err.println("número incorrecto");
+        }
+
+        sc.close();
+    }
+}

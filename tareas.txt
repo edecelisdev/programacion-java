@@ -1,0 +1,4 @@
+PENDIENTE|Comprar leche|8|4|2025|2
+HECHA|Enviar correo|1|3|2025|1
+PENDIENTE|Tarea|2|3|2025|3
+PENDIENTE|hola|27|1|2026|-1
